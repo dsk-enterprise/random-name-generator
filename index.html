@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>✨ Random Name Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ==========================================
+        HEADER
+        ========================================== -->
+        <header>
+            <div class="logo">
+                <i class="fas fa-shuffle"></i>
+                <span>Random Name Generator</span>
+            </div>
+            <p class="tagline">Generate unique, creative names in seconds</p>
+        </header>
+
+        <!-- ==========================================
+        MAIN CARD
+        ========================================== -->
+        <main class="generator-card">
+
+            <!-- Generated Name Display -->
+            <div class="name-display" id="nameDisplay">
+                <span class="generated-name" id="generatedName">Alex Morgan</span>
+                <button class="copy-btn" id="copyBtn" title="Copy to clipboard">
+                    <i class="far fa-copy"></i>
+                </button>
+            </div>
+
+            <!-- Generator Controls -->
+            <div class="controls">
+
+                <!-- Category Selector -->
+                <div class="control-group">
+                    <label for="category"><i class="fas fa-tags"></i> Category</label>
+                    <select id="category">
+                        <option value="all">✨ All Names</option>
+                        <option value="fantasy">🧙 Fantasy</option>
+                        <option value="sci-fi">🚀 Sci-Fi</option>
+                        <option value="historical">🏛️ Historical</option>
+                        <option value="modern">💼 Modern</option>
+                        <option value="nature">🌿 Nature</option>
+                        <option value="cyber">⚡ Cyberpunk</option>
+                    </select>
+                </div>
+
+                <!-- Gender Selector -->
+                <div class="control-group">
+                    <label for="gender"><i class="fas fa-user"></i> Gender</label>
+                    <select id="gender">
+                        <option value="all">🌈 Any</option>
+                        <option value="male">👨 Male</option>
+                        <option value="female">👩 Female</option>
+                        <option value="unisex">🌟 Unisex</option>
+                    </select>
+                </div>
+
+                <!-- Count -->
+                <div class="control-group">
+                    <label for="count"><i class="fas fa-list"></i> Count</label>
+                    <select id="count">
+                        <option value="1">1 Name</option>
+                        <option value="3">3 Names</option>
+                        <option value="5" selected>5 Names</option>
+                        <option value="10">10 Names</option>
+                        <option value="20">20 Names</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-row">
+                <button class="generate-btn" id="generateBtn">
+                    <i class="fas fa-wand-magic-sparkles"></i> Generate Names
+                </button>
+                <button class="reset-btn" id="resetBtn">
+                    <i class="fas fa-undo"></i> Reset
+                </button>
+            </div>
+
+            <!-- Results List -->
+            <div class="results" id="results">
+                <!-- Names rendered by JS -->
+            </div>
+
+        </main>
+
+        <!-- ==========================================
+        FOOTER
+        ========================================== -->
+        <footer>
+            <p>Click the sparkle button or press <kbd>Space</kbd> to generate</p>
+            <div class="footer-stats">
+                <span><i class="fas fa-database"></i> <span id="nameCount">0</span> names available</span>
+                <span><i class="fas fa-arrow-rotate-right"></i> <span id="generationCount">0</span> generated</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
